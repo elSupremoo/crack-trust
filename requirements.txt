@@ -1,0 +1,13 @@
+# Install a CUDA build of PyTorch first (Windows PyPI wheels are CPU-only), e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch>=2.11
+torchvision>=0.26
+numpy>=2.0
+pandas>=2.2
+opencv-python>=4.9
+pillow>=11
+matplotlib>=3.9
+pytest>=8
+# release only
+safetensors>=0.4
+huggingface_hub>=1.0

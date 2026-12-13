@@ -1,0 +1,15 @@
+data/raw/
+data/extracted/
+runs/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.log
+logs/
+
+# private call-prep notes
+INTERVIEW_NOTES.md
+
+# batch logs
+logs_*.txt

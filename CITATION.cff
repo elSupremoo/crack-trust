@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, its results or the released weights, please cite it as below, and cite the datasets listed in the README."
+title: "crack-trust: robust and selective concrete crack detection for infrastructure inspection"
+authors:
+  - family-names: Dallakoti
+    given-names: Supreme
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/elSupremoo/crack-trust"
+keywords:
+  - crack detection
+  - infrastructure inspection
+  - robustness
+  - selective prediction
+  - conformal prediction
